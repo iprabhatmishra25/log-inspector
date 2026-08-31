@@ -1,3 +1,5 @@
 Initial email validation implementation
 Added validation improvements
 Fixed domain validation
+Added email validation tests
+Final validation improvements
