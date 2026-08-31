@@ -1,10 +1,23 @@
-
 def is_valid_email(email):
-    """Validate an email address using Developer B rules."""
+    """Validate an email address using combined validation rules."""
 
     if not isinstance(email, str):
         return False
 
     email = email.strip()
-def is_valid_email(email):
-    """Validate an email address using Developer A rules."""
+
+    if email.count("@") != 1:
+        return False
+
+    username, domain = email.split("@")
+
+    if len(username) < 3:
+        return False
+
+    if not domain:
+        return False
+
+    if "." not in domain:
+        return False
+
+    return True
