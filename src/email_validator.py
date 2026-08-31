@@ -1,5 +1,5 @@
 def is_valid_email(email):
-    """Validate an email address using basic validation rules."""
+    """Validate an email address using Developer A rules."""
 
     if not isinstance(email, str):
         return False
@@ -16,10 +16,3 @@ def is_valid_email(email):
         return False
 
     return True
-def get_email_parts(email):
-    """Return username and domain from a valid email."""
-
-    if not is_valid_email(email):
-        return None
-
-    return email.split("@")
