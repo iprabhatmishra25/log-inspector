@@ -1,0 +1,1 @@
+Initial email validation implementation
